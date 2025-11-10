@@ -1,0 +1,33 @@
+{
+  "portfolio": [
+    {
+      "id": 1,
+      "ticker": "KBANK",
+      "name": "Kasikornbank",
+      "change": 1.2,
+      "value": 245000
+    },
+    {
+      "id": 2,
+      "ticker": "PTT",
+      "name": "PTT Energy",
+      "change": -0.6,
+      "value": 98000
+    },
+    {
+      "id": 3,
+      "ticker": "SCB",
+      "name": "SCB Group",
+      "change": 0.4,
+      "value": 76000
+    }
+  ],
+  "history": [
+    { "month": "Jan", "value": 420000 },
+    { "month": "Feb", "value": 430000 },
+    { "month": "Mar", "value": 425000 },
+    { "month": "Apr", "value": 440000 },
+    { "month": "May", "value": 450000 },
+    { "month": "Jun", "value": 455000 }
+  ]
+}

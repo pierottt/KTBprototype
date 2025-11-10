@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  --background: #f2fbff;
+  --foreground: #0f172a;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #f0fbff, #fdf7ec);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+@layer base {
+  * {
+    @apply border-slate-200;
+  }
+  body {
+    @apply text-xl text-slate-700;
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: 0 20px 60px rgba(148, 163, 184, 0.35);
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "messages": [
+    {
+      "id": 1,
+      "sender": "KTB Care",
+      "text": "Sawadee ka! We noticed your pension arrived. Need help moving it?",
+      "timestamp": "09:30",
+      "type": "received"
+    },
+    {
+      "id": 2,
+      "sender": "You",
+      "text": "Khob khun ka. Please set aside 1,000 THB for medicine.",
+      "timestamp": "09:31",
+      "type": "sent"
+    },
+    {
+      "id": 3,
+      "sender": "Dr. Siri",
+      "text": "Remember to log blood pressure today. Need me to call?",
+      "timestamp": "09:32",
+      "type": "received"
+    }
+  ]
+}

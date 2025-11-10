@@ -1,0 +1,25 @@
+{
+  "goals": [
+    {
+      "id": 1,
+      "title": "Family Trip to Chiang Mai",
+      "amountSaved": 48000,
+      "targetAmount": 60000,
+      "color": "#9AD5CA"
+    },
+    {
+      "id": 2,
+      "title": "Health Fund",
+      "amountSaved": 32000,
+      "targetAmount": 50000,
+      "color": "#A4C8E1"
+    },
+    {
+      "id": 3,
+      "title": "Gift for Grandkids",
+      "amountSaved": 15000,
+      "targetAmount": 20000,
+      "color": "#F2E1C1"
+    }
+  ]
+}

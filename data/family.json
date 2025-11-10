@@ -1,0 +1,46 @@
+{
+  "familyPorts": [
+    {
+      "id": 1,
+      "name": "Daughter (May)",
+      "relation": "Daughter",
+      "update": "Focusing on long-term healthcare savings",
+      "time": "2 hours ago",
+      "portfolioValue": 185000,
+      "portfolio": [
+        { "name": "Health & Wellness", "value": 70000, "color": "#9AD5CA" },
+        { "name": "Travel Memories", "value": 55000, "color": "#A4C8E1" },
+        { "name": "Education", "value": 40000, "color": "#F2E1C1" },
+        { "name": "Gifts", "value": 20000, "color": "#FBCFE8" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Grandson (Ken)",
+      "relation": "Grandson",
+      "update": "Investing to start a green business",
+      "time": "Yesterday",
+      "portfolioValue": 96000,
+      "portfolio": [
+        { "name": "Green Energy", "value": 42000, "color": "#A7F3D0" },
+        { "name": "Coding Bootcamp", "value": 28000, "color": "#BAE6FD" },
+        { "name": "Travel Fund", "value": 16000, "color": "#FDE68A" },
+        { "name": "Emergency", "value": 10000, "color": "#FCD5CE" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Sister (Bee)",
+      "relation": "Sister",
+      "update": "Keeping a calm retirement pocket",
+      "time": "3 days ago",
+      "portfolioValue": 143000,
+      "portfolio": [
+        { "name": "Daily Living", "value": 55000, "color": "#FFE5B4" },
+        { "name": "Community Giving", "value": 28000, "color": "#C7F9CC" },
+        { "name": "Healthcare", "value": 38000, "color": "#93C5FD" },
+        { "name": "Grandkids Joy", "value": 22000, "color": "#FBCFE8" }
+      ]
+    }
+  ]
+}

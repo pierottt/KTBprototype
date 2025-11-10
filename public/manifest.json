@@ -1,0 +1,22 @@
+{
+  "name": "CloudPocket+",
+  "short_name": "CloudPocket+",
+  "description": "Accessible finance and family companion for seniors.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#dff4ff",
+  "theme_color": "#8ed1fc",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icons/maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
